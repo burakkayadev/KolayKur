@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/cover.gif" alt="KolayKur: ara, kur, güncelle, kaldır. Pencerede uygulamanın gerçek kaydı: bir uygulama aranıyor, winget ve Microsoft Store sonuçları listeleniyor." width="100%"></p>
+
 > **⚠️ Proje Durumu: Arşivlendi / Artık Yayınlanmayacak**
 > Bu proje geliştirme sürecini tamamlamış olup artık yeni güncelleme almayacak ve yayınlanmayacaktır. Mevcut kaynak kodlar yalnızca referans amaçlı bırakılmıştır.
 
