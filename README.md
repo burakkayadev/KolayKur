@@ -104,7 +104,7 @@ KolayKur [MIT lisansı](LICENSE) ile dağıtılır. Kullanılan üçüncü taraf
 
 ---
 
-**Burak** ([@burakkayadev](https://github.com/burakkayadev)) · İsterseniz bir kahve: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
+**Burak** ([@burakkayadev](https://github.com/burakkayadev)) · [burakkayadev.com](https://burakkayadev.com) · [X](https://x.com/burakkayadev) · [Instagram](https://www.instagram.com/burakkayadev/) · İsterseniz bir kahve: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
 
 ---
 
@@ -134,4 +134,4 @@ KolayKur is a small Windows program that lets you use winget (the Windows packag
 
 **License:** [MIT](LICENSE); third-party components are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Pressing "Install" (Kur) means you accept that app's license. KolayKur also uses the Microsoft Store for searching and installing, and accepts the Microsoft Store terms on your behalf. The program shows this notice at first use and again when the terms change.
 
-**Burak** ([@burakkayadev](https://github.com/burakkayadev)) · Buy me a coffee: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
+**Burak** ([@burakkayadev](https://github.com/burakkayadev)) · [burakkayadev.com](https://burakkayadev.com) · [X](https://x.com/burakkayadev) · [Instagram](https://www.instagram.com/burakkayadev/) · Buy me a coffee: [buymeacoffee.com/burakkayadev](https://buymeacoffee.com/burakkayadev)
